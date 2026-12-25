@@ -68,5 +68,34 @@ h1 em{font-family:'Parisienne',cursive;font-weight:400;color:#668aa5;font-size:1
   }
   50% {
     transform: rotate(-18deg) translateY(-12px);
+    /* CORRECCIÓN: VISIBILIDAD DE LA DEDICATORIA */
+
+.letter {
+  color: #263e59 !important;
+  overflow: visible;
+}
+
+.letter-space {
+  display: block !important;
+  flex: 1 1 auto;
+  min-height: 170px;
+  height: auto;
+  visibility: visible !important;
+  opacity: 1 !important;
+  overflow: visible;
+}
+
+.letter-space p {
+  display: block !important;
+  color: #263e59 !important;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  line-height: 1.5;
+  font-weight: 500;
+  visibility: visible !important;
+  opacity: 1 !important;
+  margin: 12px 0;
+  text-align: justify;
+}
   }
 }
